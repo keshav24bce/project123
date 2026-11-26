@@ -1,0 +1,37 @@
+# Requirements for the Geospatial Visualization Module
+# Task 6 — AI Disaster Damage Assessment Team Project
+#
+# Install all dependencies with:
+#   pip install -r requirements.txt
+#
+# Tested on Python 3.10 and 3.11, Windows 10/11
+
+# ── Web application framework ─────────────────────────────────────────────────
+streamlit>=1.32.0
+
+# ── Computer vision (image annotation with bounding boxes) ───────────────────
+opencv-python>=4.9.0.80
+
+# ── Image processing ──────────────────────────────────────────────────────────
+Pillow>=10.2.0
+
+# ── Numerical computing (arrays for image processing) ─────────────────────────
+numpy>=1.26.0
+
+# ── Interactive charts (pie chart, bar chart, box plots) ──────────────────────
+plotly>=5.20.0
+
+# ── Data manipulation (tables and CSV export) ─────────────────────────────────
+pandas>=2.2.0
+
+# ── Interactive geographical map ──────────────────────────────────────────────
+folium>=0.16.0
+
+# ── Folium plugins (heatmap, marker cluster, fullscreen, measure) ─────────────
+branca>=0.7.0
+
+# ── Optional: GeoPandas for real GeoJSON/shapefile support ───────────────────
+# Uncomment the line below when real georeferenced data becomes available.
+# Install separately because it has complex C dependencies on Windows:
+#   conda install geopandas   OR   pip install geopandas
+# geopandas>=0.14.0

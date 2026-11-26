@@ -1,0 +1,163 @@
+{
+  "_metadata": {
+    "note": "DEMO DATA — All building coordinates, damage classifications, and confidence scores are SIMULATED for demonstration purposes. Replace this file with real model outputs when the AI pipeline is ready.",
+    "format_version": "1.0",
+    "coordinate_system": "Simulated WGS84 — centered around a demo disaster zone",
+    "demo_center": {"lat": 29.95, "lon": -90.07},
+    "disaster_type": "Hurricane (Simulated)",
+    "event_date": "2024-08-15",
+    "source": "Mock predictions generated for geospatial visualization module"
+  },
+  "predictions": [
+    {
+      "building_id": "BLD_001",
+      "bbox": [120, 85, 185, 145],
+      "damage_class": "no_damage",
+      "confidence": 0.96,
+      "lat": 29.9550,
+      "lon": -90.0720,
+      "polygon": [[120,85],[185,85],[185,145],[120,145]],
+      "area_sqm": 180
+    },
+    {
+      "building_id": "BLD_002",
+      "bbox": [210, 90, 275, 155],
+      "damage_class": "minor_damage",
+      "confidence": 0.88,
+      "lat": 29.9545,
+      "lon": -90.0710,
+      "polygon": [[210,90],[275,90],[275,155],[210,155]],
+      "area_sqm": 140
+    },
+    {
+      "building_id": "BLD_003",
+      "bbox": [310, 75, 390, 150],
+      "damage_class": "major_damage",
+      "confidence": 0.91,
+      "lat": 29.9538,
+      "lon": -90.0695,
+      "polygon": [[310,75],[390,75],[390,150],[310,150]],
+      "area_sqm": 220
+    },
+    {
+      "building_id": "BLD_004",
+      "bbox": [420, 80, 500, 155],
+      "damage_class": "destroyed",
+      "confidence": 0.95,
+      "lat": 29.9530,
+      "lon": -90.0680,
+      "polygon": [[420,80],[500,80],[500,155],[420,155]],
+      "area_sqm": 195
+    },
+    {
+      "building_id": "BLD_005",
+      "bbox": [520, 95, 590, 160],
+      "damage_class": "no_damage",
+      "confidence": 0.93,
+      "lat": 29.9522,
+      "lon": -90.0665,
+      "polygon": [[520,95],[590,95],[590,160],[520,160]],
+      "area_sqm": 165
+    },
+    {
+      "building_id": "BLD_006",
+      "bbox": [130, 200, 205, 265],
+      "damage_class": "minor_damage",
+      "confidence": 0.82,
+      "lat": 29.9515,
+      "lon": -90.0718,
+      "polygon": [[130,200],[205,200],[205,265],[130,265]],
+      "area_sqm": 155
+    },
+    {
+      "building_id": "BLD_007",
+      "bbox": [225, 195, 300, 270],
+      "damage_class": "destroyed",
+      "confidence": 0.97,
+      "lat": 29.9508,
+      "lon": -90.0705,
+      "polygon": [[225,195],[300,195],[300,270],[225,270]],
+      "area_sqm": 210
+    },
+    {
+      "building_id": "BLD_008",
+      "bbox": [330, 205, 400, 270],
+      "damage_class": "major_damage",
+      "confidence": 0.86,
+      "lat": 29.9500,
+      "lon": -90.0690,
+      "polygon": [[330,205],[400,205],[400,270],[330,270]],
+      "area_sqm": 185
+    },
+    {
+      "building_id": "BLD_009",
+      "bbox": [430, 190, 510, 265],
+      "damage_class": "no_damage",
+      "confidence": 0.94,
+      "lat": 29.9492,
+      "lon": -90.0675,
+      "polygon": [[430,190],[510,190],[510,265],[430,265]],
+      "area_sqm": 230
+    },
+    {
+      "building_id": "BLD_010",
+      "bbox": [530, 200, 600, 265],
+      "damage_class": "minor_damage",
+      "confidence": 0.79,
+      "lat": 29.9485,
+      "lon": -90.0660,
+      "polygon": [[530,200],[600,200],[600,265],[530,265]],
+      "area_sqm": 145
+    },
+    {
+      "building_id": "BLD_011",
+      "bbox": [140, 310, 215, 380],
+      "damage_class": "major_damage",
+      "confidence": 0.89,
+      "lat": 29.9478,
+      "lon": -90.0715,
+      "polygon": [[140,310],[215,310],[215,380],[140,380]],
+      "area_sqm": 200
+    },
+    {
+      "building_id": "BLD_012",
+      "bbox": [240, 305, 315, 380],
+      "damage_class": "destroyed",
+      "confidence": 0.93,
+      "lat": 29.9470,
+      "lon": -90.0700,
+      "polygon": [[240,305],[315,305],[315,380],[240,380]],
+      "area_sqm": 215
+    },
+    {
+      "building_id": "BLD_013",
+      "bbox": [340, 315, 415, 380],
+      "damage_class": "no_damage",
+      "confidence": 0.98,
+      "lat": 29.9462,
+      "lon": -90.0685,
+      "polygon": [[340,315],[415,315],[415,380],[340,380]],
+      "area_sqm": 175
+    },
+    {
+      "building_id": "BLD_014",
+      "bbox": [445, 310, 520, 380],
+      "damage_class": "minor_damage",
+      "confidence": 0.84,
+      "lat": 29.9455,
+      "lon": -90.0670,
+      "polygon": [[445,310],[520,310],[520,380],[445,380]],
+      "area_sqm": 160
+    },
+    {
+      "building_id": "BLD_015",
+      "bbox": [540, 315, 615, 385],
+      "damage_class": "major_damage",
+      "confidence": 0.90,
+      "lat": 29.9447,
+      "lon": -90.0655,
+      "polygon": [[540,315],[615,315],[615,385],[540,385]],
+      "area_sqm": 190
+    }
+  ]
+}
